@@ -1,0 +1,17 @@
+# Data files
+data/raw/*.csv
+data/raw/*.xlsx
+data/processed/*.csv
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+venv/
