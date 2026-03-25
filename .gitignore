@@ -15,3 +15,7 @@ Thumbs.db
 # Environment
 .env
 venv/
+
+# Keep output figures and tables in git
+!output/figures/*.png
+!output/tables/*.csv
