@@ -95,3 +95,34 @@ python run_var.py
 | `output/tables/granger_causality.csv` | Fed Funds → sector vol Granger p-values |
 | `output/tables/irf_summary.csv` | Peak response, peak day, cumulative IRF at 10d and 30d |
 | `output/tables/fevd_30day.csv` | 30-day FEVD shares by variable for each sector |
+
+## Reproducing the Analysis
+```bash
+git clone https://github.com/alelancia14/monetary-policy-volatility.git
+cd monetary-policy-volatility
+python -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+
+python run_data_collection.py
+python run_eda.py
+python run_volatility.py
+python run_var.py
+```
+
+## Limitations and Extensions
+
+- **Sample window**: The inner join across all 11 sector ETFs constrains the sample to 2018–present due to the late launch of XLRE (2015) and XLC (2018). Dropping these two ETFs would extend coverage to 2000 and capture additional rate cycles.
+- **Monetary policy surprises**: The analysis uses the effective Fed Funds rate level rather than the surprise component of FOMC decisions. Incorporating high-frequency monetary policy surprises (e.g., Gürkaynak, Sack & Swanson 2005) would sharpen identification.
+- **Cholesky ordering**: IRF identification relies on a recursive Cholesky decomposition with the Fed Funds rate ordered first. Alternative identification strategies (sign restrictions, external instruments) could be explored.
+- **Asymmetric responses**: The linear VAR does not distinguish between tightening and easing shocks. A threshold VAR or regime-switching model could capture asymmetric transmission.
+
+## Tools
+
+Python 3.x | pandas | NumPy | statsmodels | arch | yfinance | matplotlib | seaborn | scipy
+
+## Author
+
+Alessandro Lancia
+MS Economics (Data Science), Northeastern University
+[GitHub](https://github.com/alelancia14) | alelancia040@gmail.com
