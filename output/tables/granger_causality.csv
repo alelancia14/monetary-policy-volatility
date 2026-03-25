@@ -1,0 +1,12 @@
+Sector,Granger p-value,Significant (5%),Significant (10%)
+Financials,0.014175258857305138,Yes,Yes
+Technology,0.08705561252966457,No,Yes
+Energy,0.0002628615487759292,Yes,Yes
+Health Care,2.8099174086552313e-05,Yes,Yes
+Cons. Disc.,0.025606974774721174,Yes,Yes
+Cons. Staples,0.5959721563823155,No,No
+Industrials,0.39906370991608675,No,No
+Materials,0.1953672905969676,No,No
+Real Estate,6.673189817351997e-14,Yes,Yes
+Comms,0.36231318214659647,No,No
+Utilities,1.659267036348055e-05,Yes,Yes

@@ -1,0 +1,17 @@
+Variable,ADF Stat,p-value,Lags Used,Stationary?
+fed_funds_rate,-0.5144,0.8892,0,No
+vix,-4.9529,0.0,9,Yes
+treasury_10y,-0.5447,0.883,2,No
+credit_spread,-3.4649,0.0089,15,Yes
+d_fed_funds_rate,-14.0842,0.0,7,Yes
+d_vix,-15.6409,0.0,8,Yes
+d_treasury_10y,-32.8928,0.0,1,Yes
+d_credit_spread,-11.5597,0.0,14,Yes
+vol_XLF,-6.4319,0.0,8,Yes
+d_vol_XLF,-16.2051,0.0,7,Yes
+vol_XLK,-5.8058,0.0,8,Yes
+d_vol_XLK,-16.6782,0.0,7,Yes
+vol_XLE,-5.1626,0.0,12,Yes
+d_vol_XLE,-11.7406,0.0,11,Yes
+vol_XLRE,-6.2705,0.0,12,Yes
+d_vol_XLRE,-11.2385,0.0,14,Yes
