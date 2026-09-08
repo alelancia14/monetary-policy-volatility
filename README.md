@@ -4,6 +4,8 @@ I built this project to answer a practical question: **when Federal Reserve poli
 
 Instead of looking only at the S&P 500 as a whole, I analyzed all 11 major S&P 500 sectors from 2018 through 2025. The goal was to measure volatility more realistically, test whether changes in the Federal Funds Rate help predict sector-level volatility, and then see how important that relationship is compared with broader market-risk variables such as the VIX and credit spreads.
 
+What interested me most here was not just whether a p-value was significant, but whether the result actually made economic sense once I compared sectors and transmission channels.
+
 ## What I did
 
 The analysis has two main parts.
@@ -45,6 +47,10 @@ If you only want the finished results, these are the best places to look:
 ### Example output
 
 ![Fed Funds to sector volatility impulse responses](output/figures/11_irf_fed_to_vol.png)
+
+## Skills demonstrated
+
+**Time-series econometrics · market risk · GARCH / GJR-GARCH · VAR · impulse responses · Python · financial data analysis**
 
 ## Data
 
@@ -94,11 +100,14 @@ The biggest limitation is identification. The project uses changes in the effect
 
 The sample also begins in 2018 because the full 11-sector ETF set limits the common data window. The VAR identification depends on a recursive Cholesky ordering, and the model is linear, so it does not separately estimate tightening versus easing regimes.
 
-## Tools
+## Other projects
 
-Python | pandas | NumPy | statsmodels | arch | yfinance | matplotlib | scipy
+- **[Credit Model Validation — Mini MRM Pack](https://github.com/alelancia14/mini-mrm-credit-validation-pack)** — credit risk, validation metrics, model governance, and SQL/Python reproducibility.
+- **[COVID-19 Lockdowns and Air Quality](https://github.com/alelancia14/lockdown-air-quality)** — causal inference, event studies, and robustness checks.
+- **[Money Supply, Bitcoin & Gold](https://github.com/alelancia14/btc-gold-liquidity-study)** — regime-split VARs and robustness testing around a null result.
 
-## Author
+## About me
 
-**Alessandro Lancia**  
-MS Economics (Data Science), Northeastern University
+I’m **Alessandro Lancia**, an MS Economics (Data Science) student at Northeastern University. My interests sit at the intersection of finance, risk, and applied econometrics — especially problems where model output has to be interpreted carefully rather than taken at face value.
+
+[GitHub profile](https://github.com/alelancia14)
